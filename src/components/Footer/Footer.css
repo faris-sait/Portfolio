@@ -1,0 +1,19 @@
+.footer {
+  text-align: center;
+  padding: 40px 20px 30px;
+  border-top: 1px solid var(--border);
+}
+
+.footer__name {
+  font-size: 1.1rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-family: 'Fira Code', monospace;
+}
+
+.footer__copy {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: 'Fira Code', monospace;
+}

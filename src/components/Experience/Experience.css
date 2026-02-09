@@ -1,0 +1,124 @@
+.exp-timeline {
+  position: relative;
+  padding-left: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.exp-timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+  opacity: 0.3;
+}
+
+.exp-item {
+  position: relative;
+  margin-bottom: 50px;
+}
+
+.exp-item:last-child {
+  margin-bottom: 0;
+}
+
+.exp-item__dot {
+  position: absolute;
+  left: -34px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 2px solid var(--accent);
+  z-index: 2;
+}
+
+.exp-item__content {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px 28px;
+  transition: border-color 0.3s ease;
+}
+
+.exp-item__content:hover {
+  border-color: var(--border-accent);
+}
+
+.exp-item__role {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  font-family: 'Fira Code', monospace;
+}
+
+.exp-item__company {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  font-family: 'Fira Code', monospace;
+}
+
+.exp-item__bullets {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.exp-item__bullets li {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  padding-left: 18px;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.exp-item__bullets li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.exp-item__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.exp-item__skills-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: 'Fira Code', monospace;
+}
+
+.exp-item__skill-tag {
+  font-size: 0.68rem;
+  padding: 3px 10px;
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-radius: 12px;
+  font-family: 'Fira Code', monospace;
+}
+
+@media (max-width: 768px) {
+  .exp-timeline {
+    padding-left: 30px;
+  }
+  .exp-item__dot {
+    left: -24px;
+    width: 10px;
+    height: 10px;
+  }
+  .exp-item__content {
+    padding: 18px 20px;
+  }
+}
